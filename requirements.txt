@@ -1,0 +1,12 @@
+python-dotenv
+requests
+langchain
+langchain-openai
+langchain-community
+fastapi
+uvicorn
+pydantic
+langchain-text-splitters
+langchain-ollama
+langchain-core
+pinecone>=6,<8

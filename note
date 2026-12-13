@@ -1,0 +1,19 @@
+ start
+    |
+    v
+ LLM Node   <-------Model Node------------------ code like piece
+    |
+    v
+should_continue <---------Conditional edge ---------------
+    |
+ --------------
+ |             |
+ v             v
+ END          Tool Node
+                |
+                v
+              LLM call node
+                |
+                v
+               END
+
